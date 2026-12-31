@@ -1,0 +1,27 @@
+# Environment credentials and local settings
+.env
+.env.*
+!.env.example
+
+# ADK session data and generated Python files
+.adk/
+**/.adk/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local Python environments and tool caches
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Private credential files
+*.pem
+*.key
+credentials.json
+service-account*.json
